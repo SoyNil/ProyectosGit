@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscripciones - Colegio Andrés Fernandez Garrido</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background-color: #f8fafc;
+      color: #2d3748;
+    }
+
+    header {
+      background: linear-gradient(90deg, #00adf7, #4fc3f7);
+      color: #ffffff;
+      padding: 1.5rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .contenedor-header {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      width: 80px;
+      height: auto;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #ffffff;
+      color: #00adf7;
+    }
+
+    main {
+      width: 90%;
+      max-width: 1200px;
+      margin: 2rem auto;
+    }
+
+    .inscripciones {
+      background-color: #ffffff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border-left: 4px solid #00adf7;
+    }
+
+    .inscripciones h2 {
+      color: #00adf7;
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .inscripciones p {
+      font-size: 1.1rem;
+      color: #4a5568;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+    }
+
+    .inscripciones-contenido {
+      margin-bottom: 2rem;
+    }
+
+    .inscripciones-contenido h3 {
+      color: #2d3748;
+      font-size: 1.5rem;
+      margin: 1.5rem 0 1rem;
+    }
+
+    .pasos-lista, .documentos-lista {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    .pasos-lista li, .documentos-lista li {
+      padding: 0.8rem 0;
+      font-size: 1rem;
+      color: #4a5568;
+      position: relative;
+    }
+
+    .pasos-lista li::before {
+      content: '✔';
+      color: #00adf7;
+      margin-right: 0.5rem;
+    }
+
+    .documentos-lista li::before {
+      content: '📄';
+      margin-right: 0.5rem;
+    }
+
+    .niveles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .nivel {
+      background-color: #e6f3fa;
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .nivel:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0, 173, 247, 0.2);
+    }
+
+    .nivel h4 {
+      color: #00adf7;
+      margin-bottom: 0.5rem;
+    }
+
+    .boton-unirse {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      background-color: #00adf7;
+      color: #ffffff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      text-align: center;
+      transition: background 0.3s, transform 0.3s;
+      margin: 1rem auto;
+      display: block;
+      max-width: 200px;
+    }
+
+    .boton-unirse:hover {
+      background-color: #4fc3f7;
+      transform: scale(1.05);
+    }
+
+    .formulario-inscripcion {
+      background-color: #f1f9ff;
+      padding: 2rem;
+      border-radius: 12px;
+      margin-top: 2rem;
+      border: 1px solid #00adf7;
+    }
+
+    .formulario-inscripcion h3 {
+      color: #00adf7;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-grupo {
+      margin-bottom: 1rem;
+    }
+
+    .form-grupo label {
+      display: block;
+      font-weight: 500;
+      color: #2d3748;
+      margin-bottom: 0.3rem;
+    }
+
+    .form-grupo input, .form-grupo select {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #cbd5e0;
+      border-radius: 6px;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+    }
+
+    .form-grupo input:focus, .form-grupo select:focus {
+      border-color: #00adf7;
+      outline: none;
+    }
+
+    .contacto-inscripciones {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .contacto-inscripciones h3 {
+      color: #00adf7;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .contacto-inscripciones p {
+      color: #4a5568;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #00adf7, #4fc3f7);
+      color: #ffffff;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .footer-contenido {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-enlaces {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin: 1rem 0;
+    }
+
+    .footer-enlaces li a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-enlaces li a:hover {
+      text-decoration: underline;
+    }
+
+    .redes-sociales {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .redes-sociales img {
+      width: 32px;
+      height: 32px;
+      transition: transform 0.3s;
+    }
+
+    .redes-sociales img:hover {
+      transform: scale(1.1);
+    }
+
+    @media (max-width: 768px) {
+      .contenedor-header {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .niveles-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="contenedor-header">
+      <img src="logo-colegio.png" alt="Logo Colegio Andrés Fernandez Garrido" class="logo">
+      <h1>Colegio Andrés Fernandez Garrido</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#noticias">Noticias</a></li>
+          <li><a href="index.html#documentos">Documentos</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="login.html">Iniciar Sesión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="inscripciones">
+      <h2>Inscripciones 2026</h2>
+      <p>¡Forma parte de la excelencia educativa en el <strong>Colegio Andrés Fernandez Garrido</strong>! Inscríbete para el ciclo escolar 2026 y comienza tu camino hacia un futuro brillante.</p>
+
+      <div class="inscripciones-contenido">
+        <h3>Pasos para la Inscripción</h3>
+        <ol class="pasos-lista">
+          <li><strong>Solicitud en Línea:</strong> Completa el formulario de inscripción.</li>
+          <li><strong>Documentación:</strong> Presenta los documentos requeridos.</li>
+          <li><strong>Evaluación:</strong> Participa en una evaluación diagnóstica.</li>
+          <li><strong>Entrevista:</strong> Agenda una reunión con nuestro equipo de admisiones.</li>
+          <li><strong>Confirmación:</strong> Recibe la admisión y realiza el pago inicial.</li>
+        </ol>
+
+        <h3>Documentos Requeridos</h3>
+        <ul class="documentos-lista">
+          <li>Partida de nacimiento (copia certificada).</li>
+          <li>Certificado de estudios del año anterior (si aplica).</li>
+          <li>Copia del DNI del estudiante y los padres.</li>
+          <li>Constancia de no adeudo (si aplica).</li>
+          <li>2 fotos tamaño carné.</li>
+        </ul>
+
+        <h3>Niveles Académicos</h3>
+        <div class="niveles-grid">
+          <div class="nivel">
+            <h4>Nivel Inicial</h4>
+            <p>Edades: 3 a 5 años. Aprendizaje lúdico y creativo.</p>
+          </div>
+          <div class="nivel">
+            <h4>Nivel Primaria</h4>
+            <p>Grados: 1° a 6°. Desarrollo académico y personal.</p>
+          </div>
+          <div class="nivel">
+            <h4>Nivel Secundaria</h4>
+            <p>Grados: 1° a 5°. Preparación para el éxito futuro.</p>
+          </div>
+        </div>
+
+        <a href="#formulario" class="boton-unirse">Completar Formulario</a>
+      </div>
+
+      <div id="formulario" class="formulario-inscripcion">
+        <h3>Formulario de Inscripción</h3>
+        <form action="enviar-inscripcion.php" method="post">
+          <div class="form-grupo">
+            <label for="nombre">Nombre del Estudiante:</label>
+            <input type="text" id="nombre" name="nombre" required>
+          </div>
+          <div class="form-grupo">
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" required>
+          </div>
+          <div class="form-grupo">
+            <label for="nivel">Nivel Académico:</label>
+            <select id="nivel" name="nivel" required>
+              <option value="">Selecciona un nivel</option>
+              <option value="inicial">Inicial</option>
+              <option value="primaria">Primaria</option>
+              <option value="secundaria">Secundaria</option>
+            </select>
+          </div>
+          <div class="form-grupo">
+            <label for="email">Email de Contacto:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-grupo">
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" required>
+          </div>
+          <button type="submit" class="boton-unirse">Enviar Solicitud</button>
+        </form>
+      </div>
+
+      <div class="contacto-inscripciones">
+        <h3>¿Necesitas Ayuda?</h3>
+        <p>Contacta a nuestro equipo de admisiones:</p>
+        <p><strong>Teléfono:</strong> (01) 123-4567</p>
+        <p><strong>Email:</strong> admisiones@colegiogarrido.edu.pe</p>
+        <p><strong>Horario:</strong> Lunes a viernes, 8:00 - 16:00</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-contenido">
+      <p>© 2025 Colegio Andrés Fernandez Garrido. Todos los derechos reservados.</p>
+      <ul class="footer-enlaces">
+        <li><a href="politica-privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos-condiciones.html">Términos y Condiciones</a></li>
+        <li><a href="soporte.html">Soporte Técnico</a></li>
+      </ul>
+      <div class="redes-sociales">
+        <a href="https://facebook.com/colegiogarrido" target="_blank"><img src="facebook-icon.png" alt="Facebook"></a>
+        <a href="https://instagram.com/colegiogarrido" target="_blank"><img src="instagram-icon.png" alt="Instagram"></a>
+        <a href="https://twitter.com/colegiogarrido" target="_blank"><img src="twitter-icon.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

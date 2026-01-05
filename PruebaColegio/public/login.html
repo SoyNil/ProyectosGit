@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iniciar sesión - Colegio Garrido</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <main class="seccion principal">
+    <h2>Iniciar sesión</h2>
+    <form id="form-login">
+  <label>Usuario:</label>
+  <input type="text" id="usuario" required /><br><br>
+
+  <label>Contraseña:</label>
+  <input type="password" id="contrasena" required /><br><br>
+
+  <label>Tipo de usuario:</label>
+  <select id="tipoUsuario" required>
+    <option value="">Selecciona...</option>
+    <option value="alumno">Alumno</option>
+    <option value="maestro">Maestro</option>
+  </select><br><br>
+
+  <button type="submit" class="boton-unirse">Ingresar</button>
+</form>
+
+<script>
+  document.getElementById("form-login").addEventListener("submit", function (e) {
+    e.preventDefault(); // Prevenir envío real del formulario
+
+    const tipo = document.getElementById("tipoUsuario").value;
+
+    if (tipo === "alumno") {
+      window.location.href = "principalAlumnos.html";
+    } else if (tipo === "maestro") {
+      window.location.href = "principalMaestros.html";
+    } else {
+      alert("Selecciona un tipo de usuario válido.");
+    }
+  });
+</script>
+
+    <p>¿No tienes cuenta? <a href="registrar.html">Regístrate aquí</a></p>
+  </main>
+</body>
+</html>

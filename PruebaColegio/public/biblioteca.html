@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca Virtual - Colegio Andrés Fernandez Garrido</title>
+  <link rel="stylesheet" href="biblioteca.css" />
+</head>
+<body>
+  <header>
+    <div class="contenedor-header">
+      <img src="logo-colegio.png" alt="Logo Colegio Andrés Fernandez Garrido" class="logo">
+      <h1>Colegio Andrés Fernandez Garrido</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#noticias">Noticias</a></li>
+          <li><a href="index.html#documentos">Documentos</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="login.html">Iniciar Sesión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion biblioteca">
+      <h2>Biblioteca Virtual</h2>
+      <p>Explora nuestra colección de recursos digitales para apoyar tu aprendizaje en el <strong>Colegio Andrés Fernandez Garrido</strong>. Encuentra libros, guías, artículos y más.</p>
+
+      <div class="buscador">
+        <h3>Buscar Recursos</h3>
+        <form action="buscar-recursos.php" method="get">
+          <input type="text" name="query" placeholder="Buscar por título, autor o materia..." required>
+          <button type="submit" class="boton-accion">Buscar</button>
+        </form>
+      </div>
+
+      <div class="categorias">
+        <h3>Categorías</h3>
+        <ul class="categorias-lista">
+          <li><a href="#matematicas">Matemáticas</a></li>
+          <li><a href="#lengua">Lengua y Literatura</a></li>
+          <li><a href="#ciencias">Ciencias</a></li>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#ingles">Inglés</a></li>
+          <li><a href="#arte">Arte y Cultura</a></li>
+        </ul>
+      </div>
+
+      <div class="recursos-grid">
+        <div class="recurso" id="matematicas">
+          <h3>Matemáticas</h3>
+          <ul>
+            <li><a href="recursos/matematicas-guia.pdf">Guía de Álgebra Básica</a> - PDF</li>
+            <li><a href="recursos/matematicas-ejercicios.pdf">Ejercicios de Geometría</a> - PDF</li>
+            <li><a href="recursos/matematicas-video.mp4">Video: Introducción al Cálculo</a> - Video</li>
+          </ul>
+        </div>
+
+        <div class="recurso" id="lengua">
+          <h3>Lengua y Literatura</h3>
+          <ul>
+            <li><a href="recursos/lengua-ortografia.pdf">Manual de Ortografía</a> - PDF</li>
+            <li><a href="recursos/lengua-lecturas.pdf">Lecturas Recomendadas 2025</a> - PDF</li>
+            <li><a href="recursos/lengua-analisis.mp4">Análisis Literario</a> - Video</li>
+          </ul>
+        </div>
+
+        <div class="recurso" id="ciencias">
+          <h3>Ciencias</h3>
+          <ul>
+            <li><a href="recursos/ciencias-biologia.pdf">Fundamentos de Biología</a> - PDF</li>
+            <li><a href="recursos/ciencias-quimica.pdf">Química Básica</a> - PDF</li>
+            <li><a href="recursos/ciencias-experimentos.mp4">Experimentos en Física</a> - Video</li>
+          </ul>
+        </div>
+
+        <div class="recurso" id="historia">
+          <h3>Historia</h3>
+          <ul>
+            <li><a href="recursos/historia-peru.pdf">Historia del Perú</a> - PDF</li>
+            <li><a href="recursos/historia-mundial.pdf">Historia Universal</a> - PDF</li>
+            <li><a href="recursos/historia-documental.mp4">Documental: Civilizaciones Antiguas</a> - Video</li>
+          </ul>
+        </div>
+
+        <div class="recurso" id="ingles">
+          <h3>Inglés</h3>
+          <ul>
+            <li><a href="recursos/ingles-gramatica.pdf">Gramática Inglesa</a> - PDF</li>
+            <li><a href="recursos/ingles-vocabulario.pdf">Vocabulario Básico</a> - PDF</li>
+            <li><a href="recursos/ingles-conversacion.mp4">Conversación en Inglés</a> - Video</li>
+          </ul>
+        </div>
+
+        <div class="recurso" id="arte">
+          <h3>Arte y Cultura</h3>
+          <ul>
+            <li><a href="recursos/arte-pintura.pdf">Técnicas de Pintura</a> - PDF</li>
+            <li><a href="recursos/arte-musica.pdf">Introducción a la Música</a> - PDF</li>
+            <li><a href="recursos/arte-historia.mp4">Historia del Arte</a> - Video</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="contacto-biblioteca">
+        <h3>¿Necesitas Ayuda?</h3>
+        <p>Contacta al equipo de la biblioteca virtual:</p>
+        <p><strong>Email:</strong> biblioteca@colegiogarrido.edu.pe</p>
+        <p><strong>Horario:</strong> Lunes a viernes, 8:00 - 16:00</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-contenido">
+      <p>© 2025 Colegio Andrés Fernandez Garrido. Todos los derechos reservados.</p>
+      <ul class="footer-enlaces">
+        <li><a href="politica-privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos-condiciones.html">Términos y Condiciones</a></li>
+        <li><a href="soporte.html">Soporte Técnico</a></li>
+      </ul>
+      <div class="redes-sociales">
+        <a href="https://facebook.com/colegiogarrido" target="_blank"><img src="facebook-icon.png" alt="Facebook"></a>
+        <a href="https://instagram.com/colegiogarrido" target="_blank"><img src="instagram-icon.png" alt="Instagram"></a>
+        <a href="https://twitter.com/colegiogarrido" target="_blank"><img src="twitter-icon.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

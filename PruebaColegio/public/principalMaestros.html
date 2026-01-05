@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel del Maestro - Colegio Andrés Fernandez Garrido</title>
+  <link rel="stylesheet" href="maestros.css" />
+</head>
+<body>
+  <header>
+    <div class="contenedor-header">
+      <img src="logo-colegio.png" alt="Logo Colegio Andrés Fernandez Garrido" class="logo">
+      <h1>Colegio Andrés Fernandez Garrido</h1>
+    </div>
+  </header>
+
+  <div class="contenedor-principal">
+    <aside class="sidebar">
+      <div class="perfil-usuario">
+        <img src="avatar.png" alt="Avatar del Maestro" class="avatar">
+        <h3>[Nombre del Maestro]</h3>
+        <p>Docente</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#dashboard" class="activo"><i class="fas fa-home"></i> Inicio</a></li>
+          <li><a href="#horarios"><i class="fas fa-calendar"></i> Horarios</a></li>
+          <li><a href="#calificaciones"><i class="fas fa-graduation-cap"></i> Calificaciones</a></li>
+          <li><a href="#asistencias"><i class="fas fa-check-square"></i> Asistencias</a></li>
+          <li><a href="#materiales"><i class="fas fa-book"></i> Materiales</a></li>
+          <li><a href="#comunicados"><i class="fas fa-bullhorn"></i> Comunicados</a></li>
+          <li><a href="#perfil"><i class="fas fa-user"></i> Mi Perfil</a></li>
+          <li><a href="login.html"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main>
+      <section class="seccion dashboard" id="dashboard">
+        <h2>Bienvenido/a, [Nombre del Maestro]</h2>
+        <p>Tu panel de control en el <strong>Colegio Andrés Fernandez Garrido</strong>. Gestiona tus clases, calificaciones y más.</p>
+
+        <div class="dashboard-grid">
+          <div class="dashboard-item" id="horarios">
+            <h3><i class="fas fa-calendar"></i> Mis Horarios</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Hora</th>
+                  <th>Lunes</th>
+                  <th>Martes</th>
+                  <th>Miércoles</th>
+                  <th>Jueves</th>
+                  <th>Viernes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>08:00 - 09:00</td>
+                  <td>Matemáticas 3°A</td>
+                  <td>Lengua 2°B</td>
+                  <td>Ciencias 4°C</td>
+                  <td>Historia 1°A</td>
+                  <td>Inglés 3°B</td>
+                </tr>
+                <tr>
+                  <td>09:00 - 10:00</td>
+                  <td>Ciencias 2°A</td>
+                  <td>Inglés 4°B</td>
+                  <td>Matemáticas 3°C</td>
+                  <td>Lengua 1°B</td>
+                  <td>Educación Física 2°C</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="horarios.html" class="boton-accion">Ver Horario Completo</a>
+          </div>
+
+          <div class="dashboard-item" id="calificaciones">
+            <h3><i class="fas fa-graduation-cap"></i> Gestión de Calificaciones</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Estudiante</th>
+                  <th>Asignatura</th>
+                  <th>Nota</th>
+                  <th>Acción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Juan Pérez</td>
+                  <td>Matemáticas</td>
+                  <td>8.5</td>
+                  <td><a href="editar-calificacion.html" class="boton-accion">Editar</a></td>
+                </tr>
+                <tr>
+                  <td>María Gómez</td>
+                  <td>Lengua</td>
+                  <td>7.8</td>
+                  <td><a href="editar-calificacion.html" class="boton-accion">Editar</a></td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="calificaciones.html" class="boton-accion">Gestionar Todas las Calificaciones</a>
+          </div>
+
+          <div class="dashboard-item" id="asistencias">
+            <h3><i class="fas fa-check-square"></i> Registro de Asistencias</h3>
+            <ul>
+              <li><strong>3°A Matemáticas (07/07/2025):</strong> 25/30 presentes</li>
+              <li><strong>2°B Lengua (07/07/2025):</strong> 28/30 presentes</li>
+            </ul>
+            <a href="asistencias.html" class="boton-accion">Registrar Asistencias</a>
+          </div>
+
+          <div class="dashboard-item" id="materiales">
+            <h3><i class="fas fa-book"></i> Materiales Didácticos</h3>
+            <ul>
+              <li><a href="materiales/matematicas.pdf">Guía de Matemáticas 3°A</a></li>
+              <li><a href="materiales/lengua.pdf">Ejercicios de Lengua 2°B</a></li>
+            </ul>
+            <a href="materiales.html" class="boton-accion">Subir Material</a>
+          </div>
+
+          <div class="dashboard-item" id="comunicados">
+            <h3><i class="fas fa-bullhorn"></i> Comunicados</h3>
+            <ul>
+              <li><strong>10 Jul 2025:</strong> Reunión de docentes</li>
+              <li><strong>12 Jul 2025:</strong> Capacitación pedagógica</li>
+            </ul>
+            <a href="comunicados.html" class="boton-accion">Crear Comunicado</a>
+          </div>
+
+          <div class="dashboard-item" id="recursos">
+            <h3><i class="fas fa-book"></i> Recursos Institucionales</h3>
+            <ul>
+              <li><a href="biblioteca.html">Biblioteca Virtual</a></li>
+              <li><a href="planificaciones.html">Planificaciones</a></li>
+              <li><a href="capacitaciones.html">Capacitaciones</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer-contenido">
+      <p>© 2025 Colegio Andrés Fernandez Garrido. Todos los derechos reservados.</p>
+      <ul class="footer-enlaces">
+        <li><a href="politica-privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos-condiciones.html">Términos y Condiciones</a></li>
+        <li><a href="soporte.html">Soporte Técnico</a></li>
+      </ul>
+      <div class="redes-sociales">
+        <a href="https://facebook.com/colegiogarrido" target="_blank"><img src="facebook-icon.png" alt="Facebook"></a>
+        <a href="https://instagram.com/colegiogarrido" target="_blank"><img src="instagram-icon.png" alt="Instagram"></a>
+        <a href="https://twitter.com/colegiogarrido" target="_blank"><img src="twitter-icon.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel del Alumno - Colegio Andrés Fernandez Garrido</title>
+  <link rel="stylesheet" href="alumnos.css" />
+</head>
+<body>
+  <header>
+    <div class="contenedor-header">
+      <img src="logo-colegio.png" alt="Logo Colegio Andrés Fernandez Garrido" class="logo">
+      <h1>Colegio Andrés Fernandez Garrido</h1>
+    </div>
+  </header>
+
+  <div class="contenedor-principal">
+    <aside class="sidebar">
+      <div class="perfil-usuario">
+        <img src="avatar.png" alt="Avatar del Alumno" class="avatar">
+        <h3>[Nombre del Alumno]</h3>
+        <p>Estudiante</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#dashboard" class="activo"><i class="fas fa-home"></i> Inicio</a></li>
+          <li><a href="#horarios"><i class="fas fa-calendar"></i> Horarios</a></li>
+          <li><a href="#calificaciones"><i class="fas fa-graduation-cap"></i> Calificaciones</a></li>
+          <li><a href="#pagos"><i class="fas fa-money-bill"></i> Pagos</a></li>
+          <li><a href="#actividades"><i class="fas fa-running"></i> Actividades</a></li>
+          <li><a href="#recursos"><i class="fas fa-book"></i> Recursos</a></li>
+          <li><a href="#perfil"><i class="fas fa-user"></i> Mi Perfil</a></li>
+          <li><a href="login.html"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main>
+      <section class="seccion dashboard" id="dashboard">
+        <h2>Bienvenido/a, [Nombre del Alumno]</h2>
+        <p>Explora tu panel de control para gestionar tu vida académica en el <strong>Colegio Andrés Fernandez Garrido</strong>.</p>
+
+        <div class="dashboard-grid">
+          <div class="dashboard-item" id="horarios">
+            <h3><i class="fas fa-calendar"></i> Mis Horarios</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Hora</th>
+                  <th>Lunes</th>
+                  <th>Martes</th>
+                  <th>Miércoles</th>
+                  <th>Jueves</th>
+                  <th>Viernes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>08:00 - 09:00</td>
+                  <td>Matemáticas</td>
+                  <td>Lengua</td>
+                  <td>Ciencias</td>
+                  <td>Historia</td>
+                  <td>Inglés</td>
+                </tr>
+                <tr>
+                  <td>09:00 - 10:00</td>
+                  <td>Ciencias</td>
+                  <td>Inglés</td>
+                  <td>Matemáticas</td>
+                  <td>Lengua</td>
+                  <td>Educación Física</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="horarios.html" class="boton-accion">Ver Horario Completo</a>
+          </div>
+
+          <div class="dashboard-item" id="calificaciones">
+            <h3><i class="fas fa-graduation-cap"></i> Mis Calificaciones</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Asignatura</th>
+                  <th>Nota</th>
+                  <th>Comentarios</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Matemáticas</td>
+                  <td>8.5</td>
+                  <td>Excelente progreso</td>
+                </tr>
+                <tr>
+                  <td>Lengua</td>
+                  <td>7.8</td>
+                  <td>Mejorar redacción</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="calificaciones.html" class="boton-accion">Ver Todas las Calificaciones</a>
+          </div>
+
+          <div class="dashboard-item" id="pagos">
+            <h3><i class="fas fa-money-bill"></i> Registro de Pagos</h3>
+            <ul>
+              <li><strong>Mensualidad Julio 2025:</strong> <span class="estado-pagado">Pagado</span></li>
+              <li><strong>Mensualidad Agosto 2025:</strong> <span class="estado-pendiente">Pendiente (Vence: 15/08/2025)</span></li>
+              <li><strong>Cuota de Actividades:</strong> <span class="estado-pagado">Pagado</span></li>
+            </ul>
+            <a href="pagos.html" class="boton-accion">Gestionar Pagos</a>
+          </div>
+
+          <div class="dashboard-item" id="actividades">
+            <h3><i class="fas fa-running"></i> Mis Actividades</h3>
+            <ul>
+              <li><strong>Club de Debate:</strong> Jueves 15:00</li>
+              <li><strong>Fútbol:</strong> Viernes 16:00</li>
+              <li><strong>Taller de Arte:</strong> Inscripción abierta</li>
+            </ul>
+            <a href="actividades.html" class="boton-accion">Explorar Actividades</a>
+          </div>
+
+          <div class="dashboard-item" id="recursos">
+            <h3><i class="fas fa-book"></i> Recursos Académicos</h3>
+            <ul>
+              <li><a href="biblioteca.html">Biblioteca Virtual</a></li>
+              <li><a href="tareas.html">Tareas Pendientes</a></li>
+              <li><a href="materiales.html">Materiales de Clase</a></li>
+            </ul>
+          </div>
+
+          <div class="dashboard-item" id="avisos">
+            <h3><i class="fas fa-bell"></i> Avisos Importantes</h3>
+            <ul>
+              <li><strong>10 Jul 2025:</strong> Entrega de proyecto de Ciencias</li>
+              <li><strong>12 Jul 2025:</strong> Reunión de padres</li>
+            </ul>
+            <a href="avisos.html" class="boton-accion">Ver Todos los Avisos</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer-contenido">
+      <p>© 2025 Colegio Andrés Fernandez Garrido. Todos los derechos reservados.</p>
+      <ul class="footer-enlaces">
+        <li><a href="politica-privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos-condiciones.html">Términos y Condiciones</a></li>
+        <li><a href="soporte.html">Soporte Técnico</a></li>
+      </ul>
+      <div class="redes-sociales">
+        <a href="https://facebook.com/colegiogarrido" target="_blank"><img src="facebook-icon.png" alt="Facebook"></a>
+        <a href="https://instagram.com/colegiogarrido" target="_blank"><img src="instagram-icon.png" alt="Instagram"></a>
+        <a href="https://twitter.com/colegiogarrido" target="_blank"><img src="twitter-icon.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</body>
+</html>

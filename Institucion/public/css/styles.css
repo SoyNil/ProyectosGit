@@ -1,0 +1,92 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.carousel-item img {
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background-color: #343a40;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.btn-primary {
+    background-color: #1a3c6d;
+    border-color: #1a3c6d;
+}
+
+.btn-primary:hover {
+    background-color: #d4a017;
+    border-color: #d4a017;
+}
+
+.carousel-caption h5 {
+    color: #000; /* Amarillo dorado */
+    text-shadow: 2px 2px 5px rgba(78, 78, 78, 0.7);
+}
+
+.carousel-caption p {
+    color: #000; /* Blanco */
+    text-shadow: 2px 2px 5px rgba(78, 78, 78, 0.7);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-image: none; /* elimina el ícono por defecto */
+  width: 2rem;
+  height: 2rem;
+  background-color: transparent;
+  border: solid 2px black;
+  border-width: 0 3px 3px 0;
+  display: inline-block;
+  padding: 5px;
+  transform: rotate(135deg); /* para la flecha izquierda */
+}
+
+.carousel-control-next-icon {
+  transform: rotate(-45deg); /* para la flecha derecha */
+}
+
+/* Accesibilidad */
+@media (prefers-contrast: high) {
+    body {
+        background-color: #fff;
+        color: #000;
+    }
+    .navbar-dark .navbar-nav .nav-link {
+        color: #fff;
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel-caption {
+        display: none !important;
+    }
+}

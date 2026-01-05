@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colegio Andrés Fernandez Garrido</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyAuETeMw-ONxKZwSm8O_p6P1p0I3KgiUEE",
+    authDomain: "garridocolegio.firebaseapp.com",
+    projectId: "garridocolegio",
+    storageBucket: "garridocolegio.firebasestorage.app",
+    messagingSenderId: "630523594097",
+    appId: "1:630523594097:web:0c518c27686566a5f022d0",
+    measurementId: "G-KZXM9V9X9L"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+<body>
+  <header>
+    <div class="contenedor-header">
+      <img src="logo-colegio.png" alt="Logo Colegio Andrés Fernandez Garrido" class="logo">
+      <h1>Colegio Andrés Fernandez Garrido</h1>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#documentos">Documentos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="login.html">Iniciar Sesión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="seccion principal">
+      <h2>Bienvenidos al Colegio Garrido</h2>
+      <p>Formando estudiantes con excelencia, valores y compromiso desde el corazón de Lima.</p>
+      <a href="inscripciones.html" class="boton-unirse">Únete a Nosotros</a>
+    </section>
+
+    <section id="nosotros" class="seccion">
+      <h2>Sobre Nosotros</h2>
+      <div class="nosotros-contenido">
+        <div class="texto">
+          <p>El <strong>Colegio Andrés Fernandez Garrido</strong> es una institución educativa privada comprometida con la formación integral de sus estudiantes, combinando excelencia académica con valores humanos.</p>
+          <ul>
+            <li><strong>Misión:</strong> Proporcionar una educación de calidad que fomente el desarrollo intelectual y ético.</li>
+            <li><strong>Visión:</strong> Ser líderes en educación, formando ciudadanos responsables y competentes.</li>
+            <li><strong>Valores:</strong> Respeto, responsabilidad, solidaridad y excelencia.</li>
+          </ul>
+        </div>
+        <img src="campus.jpg" alt="Campus del Colegio" class="imagen-nosotros">
+      </div>
+    </section>
+
+    <section id="servicios" class="seccion">
+      <h2>Nuestros Servicios Educativos</h2>
+      <div class="servicios-grid">
+        <div class="servicio">
+          <h3>Nivel Inicial</h3>
+          <p>Entorno seguro y estimulante para los más pequeños, con énfasis en el aprendizaje lúdico.</p>
+        </div>
+        <div class="servicio">
+          <h3>Nivel Primaria</h3>
+          <p>Formación sólida en competencias académicas y habilidades sociales.</p>
+        </div>
+        <div class="servicio">
+          <h3>Nivel Secundaria</h3>
+          <p>Preparación para retos futuros con un enfoque en liderazgo y pensamiento crítico.</p>
+        </div>
+        <div class="servicio">
+          <h3>Actividades Extracurriculares</h3>
+          <p>Clubes de arte, deportes, tecnología y más para un desarrollo integral.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="noticias" class="seccion">
+      <h2>Noticias y Eventos</h2>
+      <div class="noticias-grid">
+        <article class="noticia">
+          <img src="feria-ciencias.jpg" alt="Feria de Ciencias" class="noticia-imagen">
+          <h3>Feria de Ciencias 2025</h3>
+          <p>¡Nuestros estudiantes brillaron en la Feria Regional! Descubre sus proyectos.</p>
+          <a href="noticias.html#feria" class="boton-leer">Leer Más</a>
+        </article>
+        <article class="noticia">
+          <img src="inscripciones.jpg" alt="Inscripciones" class="noticia-imagen">
+          <h3>Inscripciones 2026</h3>
+          <p>¡Asegura tu lugar en nuestro colegio! Inscripciones abiertas hasta el 30 de noviembre.</p>
+          <a href="inscripciones.html" class="boton-leer">Inscribirse</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="documentos" class="seccion">
+      <h2>Documentos</h2>
+      <p>Accede a toda la documentación necesaria para la comunidad educativa.</p>
+      <ul class="documentos-lista">
+        <li><a href="reglamento.pdf">Reglamento Escolar</a></li>
+        <li><a href="cronograma.pdf">Cronograma Académico</a></li>
+        <li><a href="comunicado.pdf">Último Comunicado</a></li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Contacto</h2>
+      <div class="contacto-contenido">
+        <div class="contacto-info">
+          <p><strong>Dirección:</strong>Av. Universitaria, Pillco Marca 10003</p>
+          <p><strong>Teléfono:</strong> (01) 123-4567</p>
+          <p><strong>Email:</strong> contacto@colegiogarrido.edu.pe</p>
+        </div>
+        <div class="contacto-mapa">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3625.30090029813!2d-76.24410018426079!3d-9.964038165437751!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91a7c298245f2b63%3A0xcf49fc857d0b46e2!2sI.E.P%20Andr%C3%A9s%20Fernandez%20Garrido!5e1!3m2!1ses-419!2spe!4v1751868085437!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-contenido">
+      <p>© 2025 Colegio Andrés Fernandez Garrido. Todos los derechos reservados.</p>
+      <ul class="footer-enlaces">
+        <li><a href="politica-privacidad.html">Política de Privacidad</a></li>
+        <li><a href="terminos-condiciones.html">Términos y Condiciones</a></li>
+        <li><a href="soporte.html">Soporte Técnico</a></li>
+      </ul>
+      <div class="redes-sociales">
+        <a href="https://facebook.com/colegiogarrido" target="_blank"><img src="facebook-icon.png" alt="Facebook"></a>
+        <a href="https://instagram.com/colegiogarrido" target="_blank"><img src="instagram-icon.png" alt="Instagram"></a>
+        <a href="https://twitter.com/colegiogarrido" target="_blank"><img src="twitter-icon.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
